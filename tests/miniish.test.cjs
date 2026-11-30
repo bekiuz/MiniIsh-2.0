@@ -2,8 +2,9 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { readFileSync } = require("node:fs");
 const vm = require("node:vm");
+const path = require("node:path");
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+const html = readFileSync(path.join(__dirname, "../index.html"), "utf8");
 const script = html.match(/<script>([\s\S]*?)<\/script>/i)?.[1];
 assert.ok(script, "MiniIsh inline application script must exist");
 
