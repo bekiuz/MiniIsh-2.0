@@ -12,6 +12,8 @@ Kichik topshiriqlarni e’lon qilish va kuzatish g‘oyasi uchun boshlang‘ich,
 - Topshiriqni tasdiq bilan o‘chirish.
 - Ma’lumotlarni brauzerning `localStorage` xotirasida saqlash.
 
+- Topshiriqlar ro‘yxatini JSON faylga zaxiralash va oldingi nusxadan tiklash.
+
 ## Ishga tushirish
 
 `index.html` faylini brauzerda oching yoki GitHub Pages orqali joylashtiring. Build vositasi yoki API kaliti talab qilinmaydi.
